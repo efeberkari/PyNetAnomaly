@@ -1,0 +1,31 @@
+{
+    "summary": {
+        "valid_packets": 20,
+        "corrupted_rows_skipped": 1,
+        "mean_bytes": 2926.8,
+        "stdev_bytes": 11089.75,
+        "dynamic_threshold_bytes": 25106.3
+    },
+    "data_exfiltration_alerts": [
+        {
+            "src_ip": "10.0.0.42",
+            "timestamp": "2026-12-03 10:01:12",
+            "bytes": 50000,
+            "threshold_bytes": 25106.3
+        }
+    ],
+    "port_scan_alerts": [
+        {
+            "src_ip": "185.220.101.45",
+            "window_start": "2026-12-03 10:00:30",
+            "unique_ports_count": 11,
+            "sample_ports": [
+                21,
+                22,
+                23,
+                25,
+                53
+            ]
+        }
+    ]
+}
